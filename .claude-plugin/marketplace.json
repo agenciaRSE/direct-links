@@ -1,0 +1,19 @@
+{
+  "name": "direct-links",
+  "owner": {
+    "name": "Diego Meijide (AGENCIA RSE)",
+    "url": "https://agenciarse.com"
+  },
+  "metadata": {
+    "description": "Direct Links: Claude gives you the exact link to every settings screen it asks you to change."
+  },
+  "plugins": [
+    {
+      "name": "direct-links",
+      "source": "./",
+      "description": "When Claude asks you to change a setting by hand, it gives you the direct link to that exact screen.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
