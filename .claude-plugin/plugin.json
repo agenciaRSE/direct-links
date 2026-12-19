@@ -1,6 +1,6 @@
 {
   "name": "direct-links",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "When Claude asks you to change a setting by hand, it gives you the direct link to that exact screen: Google Cloud, Search Console, GA4, Tag Manager, GitHub, WordPress, Plesk and more.",
   "author": {
     "name": "Diego Meijide (AGENCIA RSE)",

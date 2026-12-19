@@ -39,6 +39,7 @@ One click: right account, right project, right screen.
 - **Checks links when it can**: if Claude has a browser or HTTP tool, it opens the link once when that is cheap.
 - **Careful with destructive steps**: it links the exact item, names it and says what must *not* be touched next to it.
 - **No secrets in URLs**: tokens, passwords and personal data never go into a link.
+- **Does the local setup for you** (1.1): when the step is on your own computer, Claude creates the folder and the file you have to fill in, makes it private if it is a key or a token, opens it in the editor (or opens the exact Windows/macOS settings page), and checks it once you save, without ever reading the secret aloud. You only paste and save.
 
 ## Supported consoles
 
@@ -127,6 +128,7 @@ Antes, Claude decía «Ve a Google Cloud › APIs y servicios › Credenciales, 
 - Si no hay URL (menús de una app de escritorio), lo dice, te da la ruta del menú y el enlace más útil que haya.
 - En los pasos que borran algo, enlaza el elemento exacto y dice qué no hay que tocar.
 - Sin secretos ni datos personales en los enlaces.
+- **En tu propio equipo hace la preparación por ti** (1.1): crea la carpeta y el archivo que tienes que rellenar, lo deja privado si es una clave o un token, te lo abre en el editor (o abre la página exacta de Configuración de Windows o macOS) y lo comprueba cuando guardas, sin mostrar nunca el secreto. Tú solo pegas y guardas.
 
 **Instalación en Claude Code:** `/plugin marketplace add agenciaRSE/direct-links` y después `/plugin install direct-links@direct-links`. También puedes copiar `skills/direct-links` en `~/.claude/skills/`.
 
